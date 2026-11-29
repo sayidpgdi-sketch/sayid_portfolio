@@ -18,3 +18,7 @@ KANAKK is presented as **In Development**. This public portfolio intentionally e
 - Profile portrait: `assets/images/profile/Hero_image.webp`
 - Profile icon: `assets/icons/ICON_SAYID.webp`
 - Project preview images: `assets/images/projects/`
+
+
+## Deployment
+Production is deployed through Cloudflare Pages from the `main` branch. Static site files are served from the repository root, including the `assets/` directory.
