@@ -66,3 +66,11 @@
 .education-list h3{margin-bottom:4px}
 @media(max-width:700px){.resume-heading{display:block;margin-bottom:28px}.resume-heading>p{margin-top:16px}.experience-item,.education-list article{grid-template-columns:1fr;gap:10px;padding:22px 0}.resume-skill-grid{grid-template-columns:1fr 1fr}.resume-skill-grid article{padding:18px}.resume-skills{padding-top:70px;padding-bottom:70px}}
 @media(max-width:460px){.resume-skill-grid{grid-template-columns:1fr}}
+
+/* Contact links with clear, consistent icons */
+.contact-social{display:inline-flex;align-items:center;gap:9px}
+.contact-social svg,.contact-action svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.contact-action{gap:12px}
+.contact-action b{font-size:16px;font-weight:500;margin-left:5px}
+.contact-social:hover svg{color:var(--accent)}
+@media(max-width:650px){.contact-links{align-items:flex-start;flex-direction:column;gap:17px}.contact-social{font-size:12px}.contact-action{min-width:150px;justify-content:space-between}}
