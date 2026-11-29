@@ -104,3 +104,11 @@
 .contact-card-grid .contact-card:hover{background:#ffffff16;border-color:#9fc5ef88;color:#b9d7f5}
 .contact-card-grid .contact-email{background:#315b8a;border-color:#315b8a;color:#fff}
 .contact-card-grid .contact-email:hover{background:#24476f;border-color:#24476f;color:#fff}
+
+
+/* Keep the mobile brand name on a single line beside the header icons */
+@media(max-width:650px){
+  .brand{flex:0 1 auto;min-width:0;gap:7px}
+  .brand-lockup{flex:0 1 auto;min-width:0}
+  .brand-lockup strong{white-space:nowrap;font-size:clamp(13px,3.8vw,16px);letter-spacing:.35px;line-height:1}
+}
