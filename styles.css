@@ -74,3 +74,14 @@
 .contact-action b{font-size:16px;font-weight:500;margin-left:5px}
 .contact-social:hover svg{color:var(--accent)}
 @media(max-width:650px){.contact-links{align-items:flex-start;flex-direction:column;gap:17px}.contact-social{font-size:12px}.contact-action{min-width:150px;justify-content:space-between}}
+
+/* Compact contact and social shortcuts in the top navigation */
+.header-socials{display:flex;align-items:center;gap:13px}
+.header-socials a{width:20px;height:24px;display:grid;place-items:center;color:var(--muted);transition:color .2s,transform .2s}
+.header-socials a:hover{color:var(--ink);transform:translateY(-2px)}
+.header-socials svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav-actions{gap:16px}
+@media(max-width:1100px){.desktop-nav{gap:18px;margin-left:24px}.header-socials{gap:9px}}
+@media(max-width:800px){.desktop-nav{display:none}.header-socials{gap:12px}}
+@media(max-width:650px){.nav-actions{gap:11px}.header-socials{gap:9px}.header-socials a{width:18px}.header-socials svg{width:16px;height:16px}.brand-lockup small{font-size:6px;letter-spacing:.35px}.brand img{width:31px;height:31px}}
+@media(max-width:390px){.header-socials{gap:6px}.header-socials a{width:16px}.header-socials svg{width:15px;height:15px}.brand{gap:7px}.brand-lockup strong{font-size:16px}.brand-lockup small{font-size:5px}.theme-toggle{width:32px;height:32px}}
