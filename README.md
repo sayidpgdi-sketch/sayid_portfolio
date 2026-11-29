@@ -1,22 +1,20 @@
-# Sayid — Professional Portfolio
+# Sayid — Personal Portfolio
 
-A premium-minimal professional portfolio for a Technology & Digital Transformation Professional.
+Premium minimal, responsive personal portfolio for a Technology & Digital Transformation Professional.
 
-## Portfolio direction
-- Visual style: Premium Minimal — White
-- Themes: Light and Dark
-- Professional identity: Technology & Digital Transformation Professional
-- Deployment target: Cloudflare Pages — `sayid.pages.dev`
+## Stack
+- Semantic HTML, CSS and vanilla JavaScript
+- Responsive mobile-first layout
+- Light / dark theme toggle (remembers visitor preference)
+- Cloudflare Pages static deployment
 
-## Repository structure
-- `content/` — editable portfolio copy and structured content
-- `assets/images/` — profile, project and supporting imagery
-- `assets/icons/` — brand and technology icons
-- `assets/documents/` — CV and approved downloadable documents
-- `docs/` — content rules, asset checklist and verification notes
+## Run locally
+Open `index.html` in a browser or serve this directory with any static file server.
 
-## Content integrity
-Only verified facts should be published. Items marked **[VERIFY]** or **[ADD]** are editorial placeholders and must be resolved before launch. Do not publish confidential source code, private business data, customer information, or credentials.
+## Content & privacy
+KANAKK is presented as **In Development**. This public portfolio intentionally excludes private repositories, source code, API details, credentials and customer information. Professional history is summarised by verified areas of experience; no unverified employer dates or claims are published.
 
-## Current featured project
-KANAKK — a business management ERP being developed by Sayid. Present its status honestly as **In Development** until a public release is verified.
+## Assets
+- Profile portrait: `assets/images/profile/Hero_image.webp`
+- Profile icon: `assets/icons/ICON_SAYID.webp`
+- Project preview images: `assets/images/projects/`
