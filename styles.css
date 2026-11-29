@@ -36,3 +36,6 @@
  .viewer-next{grid-column:3;grid-row:2;z-index:2;align-self:center}
 }
 @media(prefers-reduced-motion:reduce){.gallery-shot img,.project-live-links a{transition:none}}
+
+.project-showcase{display:flex;flex-direction:column;min-width:0;min-height:440px;background:var(--soft)}.project-showcase .project-gallery{flex:1}
+@media(max-width:650px){.project-showcase{min-height:0}}
