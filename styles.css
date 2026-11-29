@@ -112,3 +112,26 @@
   .brand-lockup{flex:0 1 auto;min-width:0}
   .brand-lockup strong{white-space:nowrap;font-size:clamp(13px,3.8vw,16px);letter-spacing:.35px;line-height:1}
 }
+
+
+/* On mobile, move contact shortcuts out of the crowded brand row
+   and place them in the floating-note position beside the hero portrait. */
+@media(max-width:650px){
+  .nav-actions > .header-socials{display:none}
+  .hero-visual{position:relative}
+  .hero-visual > .hero-socials{
+    display:flex;
+    position:absolute;
+    z-index:5;
+    top:12%;
+    right:0;
+    gap:10px;
+    padding:12px 13px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    box-shadow:0 10px 28px #00000012;
+  }
+  .hero-visual > .hero-socials a{width:20px;height:24px;color:var(--muted)}
+  .hero-visual > .hero-socials svg{width:17px;height:17px}
+  .hero-visual > .floating-note{display:none}
+}
